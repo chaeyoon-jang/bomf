@@ -267,7 +267,7 @@ def get_arg_parser():
     parser.add_argument('--max_em', type=float, required=True)
     parser.add_argument('--min_f1', type=float, required=True)
     parser.add_argument('--max_f1', type=float, required=True)
-    parser.add_argument('--max_loss', type=float, required=True)
+    parser.add_argument('--min_loss', type=float, required=True)
     parser.add_argument('--max_loss', type=float, required=True)
     parser.add_argument('--niters', type=int, required=True)
     
